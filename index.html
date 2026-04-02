@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WNY Kidney Cancer Patient Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        body { font-family: 'Plus+Jakarta+Sans', sans-serif; scroll-behavior: smooth; }
+        .glass { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .hero-gradient { background: radial-gradient(circle at top right, #3b82f6, #1e3a8a); }
+        .quiz-option:hover { transform: translateY(-2px); transition: all 0.2s; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <span class="font-bold text-slate-800 tracking-tight">WNY Kidney Help</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-semibold text-slate-600">
+                <a href="#basics" class="hover:text-blue-600 transition-colors">The Basics</a>
+                <a href="#buffalo" class="hover:text-blue-600 transition-colors">Buffalo Resources</a>
+                <a href="#quiz" class="hover:text-blue-600 transition-colors">Patient Quiz</a>
+                <a href="#contact" class="px-4 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition-all">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 hero-gradient text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="max-w-3xl">
+                <span class="inline-block px-4 py-1 rounded-full bg-blue-400/20 border border-blue-400/30 text-sm font-bold mb-6">Patient Education Portal</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Navigating Kidney Cancer in Buffalo.</h1>
+                <p class="text-xl text-blue-100 mb-10 leading-relaxed">A comprehensive guide for Western New Yorkers newly diagnosed. Find world-class care at Roswell Park and community support at Gilda's Club.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#basics" class="px-8 py-4 bg-white text-blue-900 rounded-xl font-bold hover:shadow-xl transition-all">Learn the Basics</a>
+                    <a href="#quiz" class="px-8 py-4 border border-white/30 rounded-xl font-bold hover:bg-white/10 transition-all">Knowledge Check</a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative Background Element -->
+        <svg class="absolute right-0 bottom-0 opacity-10 w-1/2 h-full pointer-events-none" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" d="M44.7,-76.4C58.1,-69.2,69.2,-56.1,76.9,-41.2C84.6,-26.3,88.8,-9.6,86.1,6.1C83.4,21.8,73.8,36.5,62.3,48.2C50.8,59.9,37.3,68.6,22.6,73.5C7.9,78.4,-8,79.5,-23.4,75.4C-38.8,71.3,-53.6,62,-65.1,49.6C-76.6,37.2,-84.8,21.7,-86.3,5.6C-87.8,-10.5,-82.6,-27.2,-72.7,-40.8C-62.8,-54.4,-48.3,-64.9,-33.5,-71.4C-18.7,-77.9,-3.6,-80.4,11.1,-78.3C25.8,-76.2,31.3,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+        </svg>
+    </header>
+
+    <!-- Medical Section -->
+    <section id="basics" class="py-24 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-2 gap-16 items-start">
+            <div class="sticky top-24">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">Medical Fundamentals</h2>
+                <p class="text-slate-600 mb-8 leading-relaxed">Understanding your diagnosis is the first step in effective treatment. Kidney cancer often has a high success rate when caught early.</p>
+                <div class="space-y-6">
+                    <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100 border-l-4 border-blue-500">
+                        <h4 class="font-bold text-blue-900">1. Renall Cell Carcinoma (RCC)</h4>
+                        <p class="text-sm text-slate-500 mt-2">The most common type of kidney cancer (90%). Usually originates in the lining of small tubes in the kidney.</p>
+                    </div>
+                    <div class="p-6 bg-white rounded-2xl shadow-sm border border-slate-100 border-l-4 border-red-500">
+                        <h4 class="font-bold text-red-900">2. Symptoms to Monitor</h4>
+                        <p class="text-sm text-slate-500 mt-2">Hematuria (blood in urine), flank pain, and unexplained weight loss are the primary warning signs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-100 rounded-3xl p-8 border border-slate-200">
+                <h3 class="text-xl font-bold mb-6">Questions for Your Buffalo Provider</h3>
+                <div class="space-y-4">
+                    <div class="p-4 bg-white rounded-xl text-sm border border-slate-200 font-medium">"Am I a candidate for robotic partial nephrectomy?"</div>
+                    <div class="p-4 bg-white rounded-xl text-sm border border-slate-200 font-medium">"How will my kidney function be monitored post-surgery?"</div>
+                    <div class="p-4 bg-white rounded-xl text-sm border border-slate-200 font-medium">"What clinical trials are available at Roswell Park?"</div>
+                    <div class="p-4 bg-white rounded-xl text-sm border border-slate-200 font-medium">"Can you refer me to a renal dietitian at UBMD?"</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buffalo Resources -->
+    <section id="buffalo" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-bold mb-4">Western New York Network</h2>
+                    <p class="text-slate-400">Direct links to local specialists and support services.</p>
+                </div>
+                <div class="flex gap-4">
+                    <a href="https://www.roswellpark.org" target="_blank" class="px-6 py-2 bg-blue-600 rounded-full font-bold text-sm">Roswell Park</a>
+                    <a href="https://cscwny.org" target="_blank" class="px-6 py-2 bg-slate-800 border border-slate-700 rounded-full font-bold text-sm">Gilda's Club</a>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700">
+                    <h3 class="font-bold text-xl mb-4">Oncology Care</h3>
+                    <p class="text-sm text-slate-400 mb-6">Roswell Park offers the region's only NCI-designated Comprehensive Cancer Center experience.</p>
+                    <a href="https://www.roswellpark.org/cancer/kidney" target="_blank" class="text-blue-400 text-sm font-bold flex items-center gap-2">Patient Portal <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                </div>
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700">
+                    <h3 class="font-bold text-xl mb-4">Renal Nutrition</h3>
+                    <p class="text-sm text-slate-400 mb-6">Conners & Associates Dietetics specializes in kidney-friendly nutrition plans for Buffalo residents.</p>
+                    <a href="https://connersdietetics.com/" target="_blank" class="text-blue-400 text-sm font-bold flex items-center gap-2">Book Consultation <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                </div>
+                <div class="p-8 bg-slate-800 rounded-3xl border border-slate-700">
+                    <h3 class="font-bold text-xl mb-4">Support Groups</h3>
+                    <p class="text-sm text-slate-400 mb-6">Connect with fellow survivors at Gilda's Club Western New York (CSC WNY).</p>
+                    <a href="https://cscwny.org/" target="_blank" class="text-blue-400 text-sm font-bold flex items-center gap-2">Find Support <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Knowledge Check (Memory-Optimized) -->
+    <section id="quiz" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4">
+            <div id="quiz-card" class="bg-slate-50 border border-slate-200 rounded-[2.5rem] p-10 shadow-sm relative overflow-hidden">
+                <div id="quiz-intro">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4 text-center">Check Your Understanding</h2>
+                    <p class="text-slate-600 text-center mb-8">Empower yourself by reviewing the key facts of your diagnosis.</p>
+                    <button onclick="quiz.start()" class="w-full py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">Start Knowledge Check</button>
+                </div>
+
+                <div id="quiz-active" class="hidden">
+                    <div class="flex items-center justify-between mb-10">
+                        <div class="flex items-center gap-2">
+                            <span id="q-number" class="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center text-xs font-bold">1</span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Question <span id="q-total"></span></span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="quiz.prev()" id="prev-btn" class="p-2 text-slate-400 hover:text-blue-600 disabled:opacity-30"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg></button>
+                            <button onclick="quiz.next()" id="next-nav-btn" class="p-2 text-slate-400 hover:text-blue-600 disabled:opacity-30"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+
+                    <h3 id="q-text" class="text-xl font-bold text-slate-800 mb-8 leading-tight"></h3>
+                    
+                    <div id="q-options" class="grid grid-cols-1 gap-3 mb-8"></div>
+
+                    <div id="q-hint-box" class="hidden p-4 bg-amber-50 border border-amber-100 rounded-xl mb-6 text-sm text-amber-900 flex items-start gap-3">
+                        <svg class="w-5 h-5 text-amber-500 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"/></svg>
+                        <span id="q-hint-text"></span>
+                    </div>
+
+                    <div id="q-feedback" class="hidden p-5 rounded-2xl mb-6 border-2 transition-all">
+                        <p id="q-rationale" class="text-sm leading-relaxed"></p>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <button id="hint-btn" onclick="quiz.toggleHint()" class="flex-1 py-3 border border-slate-200 text-slate-500 rounded-xl font-bold text-sm hover:bg-slate-100 transition-colors">Show Hint</button>
+                        <button id="submit-btn" onclick="quiz.submit()" class="flex-1 py-3 bg-slate-900 text-white rounded-xl font-bold text-sm hover:bg-slate-800 transition-all">Check Answer</button>
+                    </div>
+                </div>
+
+                <div id="quiz-results" class="hidden text-center">
+                    <div class="w-24 h-24 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-2">Review Complete</h2>
+                    <p class="text-slate-500 mb-8" id="result-summary"></p>
+                    <div class="flex gap-4 justify-center">
+                        <button onclick="quiz.start()" class="px-8 py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all">Retake Review</button>
+                        <a href="#buffalo" class="px-8 py-3 border border-slate-200 rounded-xl font-bold text-slate-600">Local Specialists</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-slate-900 text-white pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-12 border-b border-slate-800 pb-20">
+                <div class="col-span-2">
+                    <h4 class="text-2xl font-bold mb-6 flex items-center gap-2">
+                        <div class="w-6 h-6 bg-blue-600 rounded flex items-center justify-center">
+                            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        </div>
+                        WNY Kidney Help
+                    </h4>
+                    <p class="text-slate-400 max-w-sm leading-relaxed mb-8">Dedicated to providing Buffalo residents with the clarity and resources needed following a kidney cancer diagnosis.</p>
+                    <div class="flex gap-4">
+                        <span class="text-xs font-bold py-1 px-3 bg-slate-800 border border-slate-700 rounded text-slate-400">Buffalo, NY</span>
+                        <span class="text-xs font-bold py-1 px-3 bg-slate-800 border border-slate-700 rounded text-slate-400">Roswell Network</span>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 text-blue-400 text-sm uppercase tracking-widest">Medical Resources</h5>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="https://www.cancer.gov" class="hover:text-white transition-colors">National Cancer Institute</a></li>
+                        <li><a href="https://www.kidneycancer.org" class="hover:text-white transition-colors">Kidney Cancer Association</a></li>
+                        <li><a href="https://wnykidneycare.com" class="hover:text-white transition-colors">WNY Kidney Care</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-6 text-blue-400 text-sm uppercase tracking-widest">Patient Portal</h5>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li><a href="#basics" class="hover:text-white transition-colors">Understanding RCC</a></li>
+                        <li><a href="#quiz" class="hover:text-white transition-colors">Check-up Quiz</a></li>
+                        <li><a href="card.html" class="hover:text-white transition-colors">Resource Card</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="text-center text-slate-600 text-[10px] mt-12 uppercase tracking-[0.3em]">Patient Education Portal © 2024</p>
+        </div>
+    </footer>
+
+    <script>
+        const quiz = {
+            data: [
+                {
+                    q: "What is the most common type of kidney cancer diagnosed in adults?",
+                    options: ["Urothelial Carcinoma", "Renal Cell Carcinoma (RCC)", "Wilms Tumor", "Sarcoma"],
+                    correct: 1,
+                    hint: "It accounts for roughly 90% of all kidney cancer cases.",
+                    rationale: "Correct! Renal Cell Carcinoma is by far the most prevalent form. Most other types are significantly rarer in adults."
+                },
+                {
+                    q: "True or False: Most people can live a full, active life with only one functioning kidney.",
+                    options: ["True", "False"],
+                    correct: 0,
+                    hint: "Human kidneys are highly efficient, and a single healthy one can filter blood effectively.",
+                    rationale: "True. A single healthy kidney is more than sufficient to handle the body's filtration needs, which is why radical nephrectomies are a viable treatment option."
+                },
+                {
+                    q: "Which Buffalo center is the only NCI-designated Comprehensive Cancer Center in the region?",
+                    options: ["UBMD", "Buffalo General", "Roswell Park", "Mercy Hospital"],
+                    correct: 2,
+                    hint: "It's located downtown and was founded in 1898 as the nation's first dedicated cancer research center.",
+                    rationale: "Roswell Park is the region's only NCI-designated center, meaning it meets the highest standards for research and clinical expertise."
+                }
+            ],
+            currentIdx: 0,
+            userAnswers: [],
+            
+            start() {
+                this.currentIdx = 0;
+                this.userAnswers = new Array(this.data.length).fill(null);
+                document.getElementById('quiz-intro').classList.add('hidden');
+                document.getElementById('quiz-results').classList.add('hidden');
+                document.getElementById('quiz-active').classList.remove('hidden');
+                this.load();
+            },
+            
+            load() {
+                const item = this.data[this.currentIdx];
+                document.getElementById('q-number').innerText = this.currentIdx + 1;
+                document.getElementById('q-total').innerText = `${this.currentIdx + 1} of ${this.data.length}`;
+                document.getElementById('q-text').innerText = item.q;
+                document.getElementById('q-hint-box').classList.add('hidden');
+                document.getElementById('q-feedback').classList.add('hidden');
+                document.getElementById('submit-btn').innerText = "Check Answer";
+                document.getElementById('submit-btn').disabled = false;
+                
+                const optsBox = document.getElementById('q-options');
+                optsBox.innerHTML = '';
+                item.options.forEach((opt, i) => {
+                    const btn = document.createElement('button');
+                    btn.className = "quiz-option w-full p-4 text-left bg-white border border-slate-200 rounded-xl hover:border-blue-300 transition-all text-sm font-medium";
+                    btn.innerText = opt;
+                    if(this.userAnswers[this.currentIdx] === i) btn.classList.add('border-blue-500', 'bg-blue-50');
+                    btn.onclick = () => this.select(i);
+                    optsBox.appendChild(btn);
+                });
+
+                document.getElementById('prev-btn').disabled = this.currentIdx === 0;
+                document.getElementById('next-nav-btn').disabled = this.currentIdx === this.data.length - 1;
+            },
+
+            select(idx) {
+                this.userAnswers[this.currentIdx] = idx;
+                const btns = document.querySelectorAll('.quiz-option');
+                btns.forEach((b, i) => {
+                    b.classList.toggle('border-blue-500', i === idx);
+                    b.classList.toggle('bg-blue-50', i === idx);
+                });
+            },
+
+            toggleHint() {
+                const box = document.getElementById('q-hint-box');
+                document.getElementById('q-hint-text').innerText = this.data[this.currentIdx].hint;
+                box.classList.toggle('hidden');
+            },
+
+            submit() {
+                const ans = this.userAnswers[this.currentIdx];
+                if (ans === null) return;
+                
+                const item = this.data[this.currentIdx];
+                const feedback = document.getElementById('q-feedback');
+                const rationale = document.getElementById('q-rationale');
+                
+                feedback.classList.remove('hidden');
+                if (ans === item.correct) {
+                    feedback.className = "p-5 rounded-2xl mb-6 border-2 bg-green-50 border-green-200 text-green-900";
+                    rationale.innerText = item.rationale;
+                } else {
+                    feedback.className = "p-5 rounded-2xl mb-6 border-2 bg-red-50 border-red-200 text-red-900";
+                    rationale.innerText = "That's not correct. Try again or check the hint!";
+                }
+
+                if (this.currentIdx === this.data.length - 1 && ans === item.correct) {
+                    document.getElementById('submit-btn').innerText = "Finish Review";
+                    document.getElementById('submit-btn').onclick = () => this.finish();
+                } else if (ans === item.correct) {
+                    document.getElementById('submit-btn').innerText = "Next Question";
+                    document.getElementById('submit-btn').onclick = () => this.next();
+                }
+            },
+
+            next() {
+                if (this.currentIdx < this.data.length - 1) {
+                    this.currentIdx++;
+                    this.load();
+                    document.getElementById('submit-btn').onclick = () => this.submit();
+                }
+            },
+
+            prev() {
+                if (this.currentIdx > 0) {
+                    this.currentIdx--;
+                    this.load();
+                }
+            },
+
+            finish() {
+                document.getElementById('quiz-active').classList.add('hidden');
+                document.getElementById('quiz-results').classList.remove('hidden');
+                document.getElementById('result-summary').innerText = `Great job! You've successfully reviewed the fundamental concepts of kidney cancer care in Buffalo. Use this knowledge to advocate for yourself during your upcoming appointments.`;
+            }
+        };
+    </script>
+</body>
+</html>
